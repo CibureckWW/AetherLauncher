@@ -10,19 +10,17 @@ Aether объединяет библиотеку игр, загрузки, вр�
 
 ## Скриншоты
 
-> Добавьте свои скриншоты в `docs/screenshots/` с указанными ниже именами.
-
 | Обзор | Библиотека |
 | --- | --- |
-| `docs/screenshots/discover.png` — карусель избранного и каталог | `docs/screenshots/library.png` — библиотека в виде сетки/списка со временем в игре |
+| ![Обзор — карусель избранного и каталог](AetherLauncher/docs/screenshots/discover.png) | ![Библиотека — сетка/список со временем в игре](AetherLauncher/docs/screenshots/library.png) |
 
 | Достижения | Витрина профиля |
 | --- | --- |
-| `docs/screenshots/achievements.png` — автоматически отслеживаемые достижения и XP | `docs/screenshots/profile.png` — баннер, рамка аватара, витрины |
+| ![Достижения — автоматически отслеживаемые достижения и XP](AetherLauncher/docs/screenshots/achievements.png) | ![Профиль — баннер, рамка аватара, витрины](AetherLauncher/docs/screenshots/profile.png) |
 
-| Друзья | Консоль хоста |
-| --- | --- |
-| `docs/screenshots/friends.png` — поиск друзей и профили только для чтения | `docs/screenshots/server.png` — живой журнал консоли хоста |
+| Друзья |
+| --- |
+| ![Друзья — поиск друзей и профили только для чтения](AetherLauncher/docs/screenshots/friends.png) |
 
 ---
 
