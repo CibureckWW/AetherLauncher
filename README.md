@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37009601/README.md)
 # Aether Launcher
 
 **Бесплатный локальный игровой лаунчер для Windows — с достижениями, опытом, витринами и друзьями.**
