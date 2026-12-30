@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+.tools/
+
+# Build output
+dist/
+dist-ssr/
+src-tauri/target/
+src-tauri/gen/
+server/target/
+Setup/
+*.pdb
+
+# Local environment
+*.local
+.env
+.env.*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.log
+
+# Databases and caches (never ship user data)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+aether.db*
+aether_server.db*
+**/aether.db*
+**/aether_server.db*
+caches/
+cache/
+
+# Secrets, tokens and private keys
+**/host_secret.json
+host_secret.json
+host_secret.local.json
+*secret*.json
+!src-tauri/host_secret.example.json
+**/quick_tunnel*
+**/quick_tunnel_creds.json
+*.pem
+*.key
+*.pfx
+*.p12
+*token*.json
+*token*.txt
+credentials.json
+
+# Local build artifacts in the repository root
+/Aether Launcher.exe
+/AetherServer.exe
+/aether_launcher_lib.dll
+
+# Runtime state
+**/cloudflared.exe
+**/cloudflared.pid
+**/ssh_tunnel.pid
+**/host_tunnel.log
+**/server.log
