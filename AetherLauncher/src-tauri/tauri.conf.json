@@ -1,0 +1,98 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Aether Launcher",
+  "version": "0.1.0",
+  "identifier": "com.aether.launcher",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Aether Launcher",
+        "width": 1180,
+        "height": 740,
+        "minWidth": 640,
+        "minHeight": 470,
+        "center": true,
+        "resizable": true,
+        "maximized": false,
+        "decorations": false,
+        "transparent": false,
+        "shadow": true
+      },
+      {
+        "label": "overlay",
+        "url": "overlay.html",
+        "title": "Aether Overlay",
+        "width": 560,
+        "height": 700,
+        "minWidth": 460,
+        "minHeight": 520,
+        "resizable": true,
+        "decorations": false,
+        "transparent": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "center": true,
+        "shadow": false
+      },
+      {
+        "label": "hud_overlay",
+        "url": "hud.html",
+        "title": "Aether HUD",
+        "width": 1280,
+        "height": 720,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "closable": false,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "focus": false,
+        "focusable": false,
+        "shadow": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self' ipc: http://ipc.localhost; connect-src 'self' ipc: http://ipc.localhost http: https: ws: wss:; img-src 'self' asset: http: https: data: blob:; media-src 'self' asset: http: https: data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; frame-src 'self' https:; object-src 'none'; base-uri 'self'",
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "**"
+        ]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "displayLanguageSelector": false
+      }
+    },
+    "shortDescription": "A free, local-first game launcher with achievements and profile showcases.",
+    "longDescription": "Aether Launcher is a free, open, local-first game launcher for Windows. Connect JSON catalogs, download and launch games, track playtime and local emulator achievements, and build completely free profile showcases.",
+    "resources": [
+      "libwinpthread-1.dll"
+    ]
+  }
+}
