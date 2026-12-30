@@ -16,15 +16,15 @@ Aether объединяет библиотеку игр, загрузки, вр�
 
 | Обзор | Библиотека |
 | --- | --- |
-| ![Обзор — карусель избранного и каталог](AetherLauncher/dist/discover.png) | ![Библиотека — сетка/список со временем в игре](AetherLauncher/dist/library.png) |
+| ![Обзор — карусель избранного и каталог](AetherLauncher/docs/screenshots/discover.png) | ![Библиотека — сетка/список со временем в игре](AetherLauncher/docs/screenshots/library.png) |
 
 | Достижения | Витрина профиля |
 | --- | --- |
-| ![Достижения — автоматически отслеживаемые достижения и XP](AetherLauncher/dist/achievements.png) | ![Профиль — баннер, рамка аватара, витрины](AetherLauncher/dist/profile.png) |
+| ![Достижения — автоматически отслеживаемые достижения и XP](AetherLauncher/docs/screenshots/achievements.png) | ![Профиль — баннер, рамка аватара, витрины](AetherLauncher/docs/screenshots/profile.png) |
 
 | Друзья |
 | --- |
-| ![Друзья — поиск друзей и профили только для чтения](AetherLauncher/dist/friends.png) |
+| ![Друзья — поиск друзей и профили только для чтения](AetherLauncher/docs/screenshots/friends.png) |
 
 ---
 
